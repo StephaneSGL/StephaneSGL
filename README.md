@@ -31,7 +31,7 @@ Status: Building...
 ## Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,html,css,git,github,linux,vscode,arduino&perline=13" alt="Technologies">
+  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,html,git,github,linux,vscode,arduino&perline=13" alt="Technologies">
 </p>
 
 ## Contributions
