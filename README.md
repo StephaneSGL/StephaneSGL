@@ -1,6 +1,6 @@
 <div align="center">
 
-# Software Projects, Automation, and AI
+# Software Projects and AI
 
 ### Software development · Systems · Artificial intelligence
 
